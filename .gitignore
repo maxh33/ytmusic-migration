@@ -1,0 +1,54 @@
+·# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# OAuth credentials - NEVER commit these
+oauth_source.json
+oauth_dest.json
+oauth.json
+
+# Exports
+*.export.json
+ytmusic_export.json
+backup_*.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Sensitive files - NEVER commit these
+*.pem
+*.key
+credentials.json
+oauth_creds.json
+secrets.json
+*.secret
+id_rsa
+id_ed25519
